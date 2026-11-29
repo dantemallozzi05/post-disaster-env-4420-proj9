@@ -6,10 +6,20 @@ HurricaneCityReplica/Binaries/
 HurricaneCityReplica/*.png
 
 # Ignore all downloaded packs in Content, but keep maps and team-made assets
-HurricaneCityReplica/Content/*
-!HurricaneCityReplica/Content/*.umap
-!HurricaneCityReplica/Content/*_BuiltData.uasset
-!HurricaneCityReplica/Content/Maps/
-!HurricaneCityReplica/Content/Team/
-!HurricaneCityReplica/Content/__ExternalActors__/
-!HurricaneCityReplica/Content/__ExternalObjects__/
+HurricaneCityReplica/Plugins/**/Intermediate/
+HurricaneCityReplica/Plugins/**/Binaries/
+
+# macOS generated files
+.DS_Store
+
+# IDE generated files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.xcworkspace
+*.xcodeproj
+
+# Temporary files
+*.tmp
+*.log
