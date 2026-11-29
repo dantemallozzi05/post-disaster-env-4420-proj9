@@ -6,6 +6,9 @@ This project focuses on creating a hurricane-damaged environment in Unreal Engin
 
 The environment represents the aftermath of a hurricane and incorporates residential and commercial buildings, roads, parking lots, open areas, vegetation, flooding, damaged infrastructure, debris, humans, and animals. These elements create a simulated disaster environment that can support research involving autonomous navigation, obstacle avoidance, survivor detection, and search-and-rescue operations.
 
+### Demo Recording
+A link to the demo recording of the map is located at: `https://drive.google.com/drive/folders/1mf95TJkFce3sUMNk0TY6HeEeKNT1nDWZ?usp=sharing`
+
 ## 2. Project Objectives
 The main objectives of this project are to:
 - Create a large, navigable residential environment.
