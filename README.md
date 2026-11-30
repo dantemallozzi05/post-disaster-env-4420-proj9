@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project focuses on creating a hurricane-damaged environment in Unreal Engine 5.8 (UE5) for future unmanned aerial vehicle (UAV) and ground-robot search-and-rescue experiments.
+This project focuses on creating a hurricane-damaged environment in Unreal Engine 5.8 (UE5) for unmanned aerial vehicle (UAV) and ground-robot search-and-rescue experiments.
 
 The environment represents the aftermath of a hurricane and incorporates residential and commercial buildings, roads, parking lots, open areas, vegetation, flooding, damaged infrastructure, debris, humans, and animals. These elements create a simulated disaster environment that can support research involving autonomous navigation, obstacle avoidance, survivor detection, and search-and-rescue operations.
 
@@ -57,7 +57,7 @@ The environment includes a road network connecting residential areas, commercial
 
 **Status:** Complete
 
-Disaster-related objects and effects were incorporated throughout the environment to represent the aftermath of a hurricane. These elements provide visual realism and introduce potential obstacles for future search-and-rescue experiments.
+Disaster-related objects and effects were incorporated throughout the environment to represent the aftermath of a hurricane. These elements provide visual realism and introduce potential obstacles for search-and-rescue experiments.
 
 The following disaster-related objects and effects are represented in the environment:
 
@@ -70,16 +70,15 @@ The following disaster-related objects and effects are represented in the enviro
 | 5 | Wrecked vehicles | Represent damage to vehicles following the disaster |
 | 6 | Brick ruins | Represent damaged masonry and structural collapse |
 | 7 | Steel scrap piles | Represent scattered metal debris |
-| 8 | Broken pavement and tile debris | Represent damaged surfaces and infrastructure |
-| 9 | Construction materials and scattered supplies | Represent displaced materials and miscellaneous debris |
-| 10 | Rubble piles | Represent accumulated debris from damaged structures |
-| 11 | House debris | Represent destruction and debris surrounding residential buildings |
+| 8 | Construction materials and scattered supplies | Represent displaced materials and miscellaneous debris |
+| 9 | Rubble piles | Represent accumulated debris from damaged structures |
+| 10 | House debris | Represent destruction and debris surrounding residential buildings |
 
 ### 4.5 Survivor Locations and Human Models
 
 **Status:** Complete
 
-Designated survivor locations were incorporated throughout the environment to represent potential targets for future search-and-rescue operations. Flags, backpacks, and location markers were used to identify designated target locations. Human character models were also incorporated to represent survivors within the disaster environment. Selected human characters were configured with animations to introduce movement and improve realism.
+Designated survivor locations were incorporated throughout the environment to represent potential targets for search-and-rescue operations. Flags, backpacks, and location markers were used to identify designated target locations. Human character models were also incorporated to represent survivors within the disaster environment. Selected human characters were configured with animations to introduce movement and improve realism.
 
 ### 4.6 Animal Models and Animations
 
@@ -91,9 +90,9 @@ Several animal models were incorporated throughout the environment to represent 
 
 **Status:** Complete
 
-Designated starting locations were established for future UAV and ground robot experiments. Location markers were used to identify these positions within the environment.
+Designated starting locations were established for UAV and ground robot experiments. Location markers were used to identify these positions within the environment.
 
-The UAV starting location provides a reference point for future aerial exploration, while the ground robot starting location provides a reference point for ground-based navigation and search operations.
+The UAV starting location provides a reference point for aerial exploration, while the ground robot starting location provides a reference point for ground-based navigation and search operations.
 
 These locations can support consistent initialization conditions for search-and-rescue experiments.
 
